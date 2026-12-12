@@ -1,0 +1,10 @@
+build/
+.vs/
+out/
+vcpkg_installed/
+CMakeCache.txt
+CMakeFiles/
+*.exe
+*.obj
+*.pdb
+*.dll
